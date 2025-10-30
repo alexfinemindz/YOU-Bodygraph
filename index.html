@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Generate Your Human Design Chart Correctly</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+    color: #333;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+  }
+
+  .container {
+    max-width: 850px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    padding: 40px 30px;
+  }
+
+  h1 {
+    text-align: center;
+    color: #333;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+  }
+
+  .toggle-btn {
+    background: #b68b5a;
+    color: #fff;
+    font-weight: 500;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 18px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+  }
+
+  .toggle-btn:hover {
+    background: #a17849;
+  }
+
+  .content {
+    display: none;
+    overflow: hidden;
+    animation: fadeIn 0.6s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from {opacity: 0; transform: translateY(-5px);}
+    to {opacity: 1; transform: translateY(0);}
+  }
+
+  .step {
+    background: #fdf8f4;
+    border: 1px solid #e3d5c3;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 25px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+
+  h2 {
+    color: #4a4a4a;
+    font-size: 1.3em;
+    border-left: 6px solid #b68b5a;
+    padding-left: 10px;
+    margin-bottom: 10px;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 20px;
+  }
+
+  ul li::before {
+    content: "✔️ ";
+  }
+
+  .note {
+    background: #f3f8ff;
+    border-left: 5px solid #4a90e2;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 6px;
+  }
+
+  .tip {
+    background: #fff8e6;
+    border-left: 5px solid #f7c948;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-radius: 6px;
+  }
+
+  .footer {
+    text-align: center;
+    font-size: 0.95em;
+    margin-top: 50px;
+    color: #555;
+  }
+
+  bodygraph-embed {
+    display: block;
+    margin: 40px auto;
+    max-width: 100%;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>✨ How to Generate Your Human Design Chart Correctly ✨</h1>
+
+  <button class="toggle-btn" onclick="toggleContent()">Click to Show / Hide Instructions</button>
+
+  <div class="content" id="instructions">
+    <p>Before you explore your design, make sure your birth details are entered as accurately as possible. This helps you get clear, reliable results from your chart.</p>
+
+    <div class="step">
+      <h2>🗺️ Step 1: Enter Your Birthplace Correctly</h2>
+      <ul>
+        <li>Type in the exact town or city where you were born — not just the country.</li>
+        <li>If your town doesn’t appear, choose the nearest major town or city in the same region or island.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <h2>⏰ Step 2: If You Don’t Know Your Exact Birth Time</h2>
+      <p>Your birth time shapes your energy type, authority, and chart design, so getting close helps.</p>
+
+      <div class="note">
+        <strong>🔹 Check first:</strong><br>
+        Ask parents, family, or look in hospital or baby records.
+      </div>
+
+      <div class="note">
+        <strong>🔹 If no records exist:</strong><br>
+        Use an estimated time:
+        <ul style="list-style-type: none;">
+          <li>Natural birth: Often early morning (6–9 am)</li>
+          <li>C-section: Often around midday, when doctors begin operations</li>
+        </ul>
+      </div>
+
+      <div class="note">
+        <strong>🔹 Test different times:</strong><br>
+        Run your chart every 2 hours through the day and compare what changes.<br>
+        Notice which type, strategy, and authority feel most natural or familiar — that’s usually your true chart.
+      </div>
+    </div>
+
+    <div class="step">
+      <h2>🌍 Step 3: Check Your Time Zone</h2>
+      <ul>
+        <li>Ensure your birthplace automatically adjusts to the correct time zone for your birth date.</li>
+        <li>If the system can’t find your exact location, use a nearby major city in the same country/time zone.</li>
+        <li>Don’t stress if the time isn’t exact to the minute — a close match still gives reliable results.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <h2>📋 Step 4: Double-Check Your Details</h2>
+      <p>Before generating your chart, confirm:</p>
+      <ul>
+        <li>Date – correct day / month / year</li>
+        <li>Birthplace – appears correctly on the map</li>
+        <li>Time – AM / PM selected properly</li>
+      </ul>
+
+      <p>Then click <strong>Generate Chart</strong> — you’ll see your:<br>
+      ✨ <strong>Energy Type</strong> ✨ <strong>Strategy</strong> ✨ <strong>Authority</strong> ✨ <strong>Profile</strong> ✨ <strong>BodyGraph</strong></p>
+    </div>
+
+    <div class="step">
+      <h2>💫 Step 5: Trust Your Energy</h2>
+      <p>If your chart shifts slightly between times and you’re unsure which is “right,” listen to your body and intuition.<br>
+      Human Design is about self-recognition, not perfection.<br>
+      The chart that feels most authentic to your lived experience is usually the one that matches your true design.</p>
+    </div>
+
+    <div class="step">
+      <h2>🌺 Extra Tip for Polynesian Clients</h2>
+      <ul>
+        <li>For those born in Tonga, type “Tongatapu”, not “Tonga.”</li>
+        <li>If your island isn’t listed, use the closest capital city with a timezone, for example:
+          <ul>
+            <li>Suva (Fiji)</li>
+            <li>Apia (Samoa)</li>
+            <li>Nuku’alofa (Tonga)</li>
+            <li>Auckland (NZ)</li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="tip">
+        <strong>Tip:</strong> For people born across the Pacific Islands, location differences rarely change the core energy type — so choose the closest available option.
+      </div>
+
+      <p>If you were born on a smaller island with no recorded time or official hospital data:</p>
+      <p>Use Nuku’alofa (Tonga), Apia (Samoa), Suva (Fiji), or Auckland (NZ) as a close time reference.<br>
+      The energetic difference is usually small unless you were born right at sunrise or sunset.</p>
+
+      <p><strong>Remember:</strong> Human Design is here to help you understand how your energy naturally flows — not to fit you into a box. The clearer your details, the clearer your self-recognition will be.</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>Any investments in the <strong>Charts for Sale</strong> help to run the website and the creation of the training videos.<br>
+    <strong>Thank you for your support!</strong></p>
+  </div>
+
+  <!-- Bodygraph Human Design Chart Embed -->
+  <script src="https://app.bodygraph.com/integrate-chart/js" defer></script><bodygraph-embed chart-id="25514" token="5d35a451-ab6c-442b-abcd-91a6f1eac17b"></bodygraph-embed>
+</div>
+
+<script>
+  function toggleContent() {
+    const content = document.getElementById("instructions");
+    const button = document.querySelector(".toggle-btn");
+    if (content.style.display === "block") {
+      content.style.display = "none";
+      button.textContent = "Click to Show Instructions";
+    } else {
+      content.style.display = "block";
+      button.textContent = "Click to Hide Instructions";
+    }
+  }
+</script>
+
+</body>
+</html>
